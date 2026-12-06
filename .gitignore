@@ -1,0 +1,8 @@
+
+venv/
+__pycache__/
+*.pyc
+*.db
+dataset/student_images/*
+!dataset/student_images/.gitkeep
+.env

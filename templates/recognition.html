@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Face Recognition</title>
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Face Recognition System</h1>
+        <p>Automatic Student Identification</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Live Face Recognition</h2>
+
+        <video id="video" width="500"
+               height="350" autoplay playsinline></video>
+
+        <canvas id="canvas" width="500"
+                height="350" hidden></canvas>
+
+        <h3 id="recognitionResult">
+            Waiting for camera...
+        </h3>
+
+        <a href="/">Back to Home</a>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

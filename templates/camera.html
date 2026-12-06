@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Face Capture</title>
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Face Capture</h1>
+        <p>Capture Student Photo Using Webcam</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Capture Student Face</h2>
+
+        <input type="text" id="student_id"
+               placeholder="Enter Student ID">
+
+        <input type="text" id="student_name"
+               placeholder="Enter Student Name">
+
+        <div>
+            <video id="video" width="400"
+                   height="300" autoplay playsinline></video>
+        </div>
+
+        <br>
+
+        <button onclick="capturePhoto()">
+            Capture Photo
+        </button>
+
+        <canvas id="canvas" width="400"
+                height="300" hidden></canvas>
+
+        <p id="message"></p>
+
+        <br>
+
+        <a href="/">Back to Home</a>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
